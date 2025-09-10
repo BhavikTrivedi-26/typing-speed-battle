@@ -5,8 +5,10 @@ Challenge yourself to type fast and accurately, and track your **WPM (words per 
 
 ---
 
-## 🌐 Live Demo  
-👉 [Click here to play](https://BhavikTrivedi-26.github.io/typing-speed-battle/)  
+##  Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge&logo=github)](https://BhavikTrivedi-26.github.io/typing-speed-battle/)
+
 
 ---
 
